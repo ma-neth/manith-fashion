@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="km">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ma Nith Fashion | Fashion Store</title>
+
+    <!-- Khmer and English fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#" class="logo">MA NITH FASHION.</a>
+
+            <div class="nav-actions">
+                <button id="language-btn">EN</button>
+
+                <button id="cart-btn">
+                    កន្ត្រក (<span id="cart-count">0</span>)
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Homepage -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="subtitle"
+               data-km="សូមស្វាគមន៍មកកាន់"
+               data-en="WELCOME TO">
+                សូមស្វាគមន៍មកកាន់
+            </p>
+
+            <h1
+                data-km="សម្លៀកបំពាក់ និងឈុតគេងសម្រាប់នារី"
+                data-en="Simple, but stylish.">
+                សម្លៀកបំពាក់ និងឈុតគេងសម្រាប់នារី
+            </h1>
+
+            <p
+                data-km="ទំនិញស្អាត • តម្លៃសមរម្យ • ងាយស្រួលបញ្ជាទិញ"
+                data-en="Discover your style with quality everyday clothing.">
+                ទំនិញស្អាត • តម្លៃសមរម្យ • ងាយស្រួលបញ្ជាទិញ
+            </p>
+
+            <a href="#products" class="shop-btn"
+               data-km="ទិញឥឡូវនេះ"
+               data-en="Shop Now">
+                មើលទំនិញ
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="images/banner.jpg" alt="Ma Nith Fashion collection">
+        </div>
+
+    </section>
+
+
+    <!-- Products -->
+    <section class="products-section" id="products">
+
+        <div class="section-heading">
+            <div>
+                <p class="subtitle">MA NITH COLLECTION</p>
+
+                <h2 data-km="ស្វែងរកសម្លៀកបំពាក់ដែលអ្នកចូលចិត្ត"
+                    data-en="Our Products">
+                    ស្វែងរកសម្លៀកបំពាក់ដែលអ្នកចូលចិត្ត
+                </h2>
+            </div>
+        </div>
+
+        <div class="product-grid" id="product-list">
+            <!-- Products will be displayed by JavaScript -->
+        </div>
+
+    </section>
+
+
+    
+    
+    <!-- Shopping Cart -->
+    <section class="cart-section" id="cart">
+      
+      <h2 data-km="កន្ត្រកទំនិញ"
+      data-en="Shopping Cart">
+      កន្ត្រកទំនិញ
+    </h2>
+    
+    <div id="cart-items"></div>
+    
+    <h3>
+      <span data-km="សរុប៖"
+      data-en="Total:">
+      សរុប៖
+    </span>
+    
+    $<span id="cart-total">0.00</span>
+  </h3>
+  
+  <button id="order-btn" class="shop-btn"
+  data-km="បញ្ជាទិញតាម Telegram"
+  data-en="Order via Telegram">
+  បញ្ជាទិញតាម Telegram
+</button>
+
+</section>
+
+
+<!-- About -->
+<section class="about" id="about">
+
+    <h2 data-km="អំពីហាងរបស់យើង"
+        data-en="About Our Store">
+        អំពីហាងរបស់យើង
+    </h2>
+
+    <p
+        data-km="យើងផ្តល់ជូនសម្លៀកបំពាក់ និងឈុតគេង
+                    សម្រាប់នារីដែលមានភាពស្រស់ស្អាត
+                    និងងាយស្រួលពាក់ប្រចាំថ្ងៃ។។"
+        data-en="We offer stylish and quality clothing for everyone.">
+        យើងផ្តល់ជូនសម្លៀកបំពាក់ និងឈុតគេង
+                    សម្រាប់នារីដែលមានភាពស្រស់ស្អាត
+                    និងងាយស្រួលពាក់ប្រចាំថ្ងៃ។។
+    </p>
+
+</section>
+
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+
+        <h2 data-km="ទំនាក់ទំនង"
+            data-en="Contact Us">
+            ទំនាក់ទំនង
+        </h2>
+
+        <p>Ma Nith Fashion</p>
+        <p>📍 Phnom Penh, Cambodia</p>
+        <p>📞 088 773 4662</p>
+
+        <a href="https://t.me/VidMANith" target="_blank">
+        ទំនាក់ទំនង Telegram
+        </a>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <h2>MA NITH FASHION.</h2>
+        <p>© 2026 Ma Nith Fashion</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
