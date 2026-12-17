@@ -5,11 +5,11 @@
 
 const products = [
     {
-        id: 1,
-        nameKm: "ឈុតគេងនារី",
-        nameEn: "Women's Sleepwear",
+        id: "1",
+        nameKm: "ឈុតគេងនារីម៉ូតថ្មី",
+        nameEn: "New Style Sleepwear",
         price: 8,
-        image: "images/shirt.jpg",
+        image: "./images/img1.jpg",
         stock: {
             S: 5,
             M: 10,
@@ -20,11 +20,11 @@ const products = [
     },
 
     {
-        id: 2,
+        id: "2",
         nameKm: "ឈុតគេងនារីម៉ូតថ្មី",
         nameEn: "New Style Sleepwear",
         price: 15,
-        image: "images/pants.jpg",
+        image: "./images/img2.jpg",
         stock: {
             M: 5,
             L: 8,
@@ -56,6 +56,7 @@ function displayProducts() {
             .filter(size => product.stock[size] > 0);
 
         return `
+        <div class="bg-card">
             <div class="product-card" id="product-${product.id}">
 
                 <img src="${product.image}" alt="${name}">
@@ -101,7 +102,7 @@ function displayProducts() {
 
                     <button
                         class="add-btn"
-                        onclick="addToCart(${product.id})">
+                       onclick="addToCart('${product.id}')">
 
                         ${currentLanguage === "km"
                             ? "បន្ថែមទៅកន្ត្រក"
@@ -112,6 +113,8 @@ function displayProducts() {
                 </div>
 
             </div>
+        
+        </div>
         `;
 
     }).join("");
@@ -256,7 +259,7 @@ function updateCart() {
                 </div>
 
                 <button class="remove-btn"
-                    onclick="removeFromCart(${item.id}, '${item.size}')">
+                    onclick="removeFromCart('${item.id}', '${item.size}')">
 
                     ${currentLanguage === "km" ? "លុប" : "Remove"}
 
@@ -366,10 +369,10 @@ document.getElementById("order-btn")
                 : item.nameEn;
 
             message +=
-                `Product: ${name}\n` +
-                `Size: ${item.size}\n` +
-                `Quantity: ${item.quantity}\n` +
-                `Subtotal: $${(item.price * item.quantity).toFixed(2)}\n\n`;
+                `កូដទំនិញ: ${item.id}\n` +
+                `សាយ: ${item.size}\n` +
+                `ចំនួន: ${item.quantity}\n` +
+                `សរុប: $${(item.price * item.quantity).toFixed(2)}\n\n`;
 
         });
 
@@ -380,9 +383,16 @@ document.getElementById("order-btn")
         message += `Total: $${total.toFixed(2)}\n`;
         message += "Thank you!";
 
-        const telegramURL = "https://t.me/Neth_hhh";
+        const telegramURL =
+            "https://t.me/share/url?url=@Neth_hhh" +
+            encodeURIComponent(window.location.href) +
+            "&text=" + encodeURIComponent(message);
 
         window.open(telegramURL, "_blank");
+
+        // const telegramURL = "https://t.me/Neth_hhh";
+
+        // window.open(telegramURL, "_blank");
 
     });
 

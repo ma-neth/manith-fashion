@@ -31,6 +31,10 @@ header {
     width: 100%;
     background: #ffffff;
     border-bottom: 1px solid #eeeeee;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
 }
 
 .navbar {
@@ -85,6 +89,7 @@ header {
 }
 
 .subtitle {
+    padding-top: 55px;
     font-size: 12px;
     letter-spacing: 2px;
     color: #888888;
@@ -94,12 +99,12 @@ header {
     display: inline-block;
     margin-top: 25px;
     padding: 13px 28px;
-    background: #222222;
+    background: #000000;
     color: white;
     border: none;
     border-radius: 4px;
     font-size: 14px;
-    transition: background 0.3s;
+    transition: 0.3s;
 }
 
 .shop-btn:hover {
@@ -135,19 +140,26 @@ header {
     gap: 25px;
 }
 
+/* .bg-card{
+    background-color: #f2d9d7;
+    border-radius: 14px;
+} */
+
 .product-card {
     overflow: hidden;
 }
 
 .product-card img {
+    /* padding: 10px; */
     width: 100%;
     height: 350px;
     object-fit: cover;
-    background: #f3f3f3;
+    background: #f2d9d7;
 }
 
 .product-info {
-    padding: 15px 0;
+    /* margin: 10px; */
+    padding: 15px 0px;
 }
 
 .product-info h3 {
@@ -175,7 +187,7 @@ header {
 
 /* About */
 .about {
-    background: #f7f7f7;
+    /* background: #f7f7f7; */
     text-align: center;
     padding: 80px 20px;
 }
@@ -192,11 +204,8 @@ header {
 
 /* Shopping Cart */
 
-#cart {
-  background-color: bisque;
-}
-
 .cart-section {
+    background-color: bisque;
     max-width: 800px;
     margin: 80px auto;
     padding: 25px;
@@ -300,9 +309,9 @@ footer p {
 /* Product Price */
 
 .price {
-    font-size: 18px !important;
-    font-weight: 700;
-    color: #79553b !important;
+    font-size: 22px !important;
+    font-weight: 900;
+    color: #000000 !important;
     margin: 10px 0;
 }
 
@@ -401,7 +410,7 @@ footer p {
 @media (max-width: 768px) {
 
     .product-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .product-card img {
@@ -416,11 +425,11 @@ footer p {
 @media (max-width: 450px) {
 
     .product-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .product-card img {
-        height: 350px;
+        height: 180px;
     }
 
     .logo {
