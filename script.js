@@ -384,7 +384,7 @@ document.getElementById("order-btn")
         message += "Thank you!";
 
         const telegramURL =
-            "https://t.me/share/url?url=@Neth_hhh" +
+            "https://t.me/share/url?url=" +
             encodeURIComponent(window.location.href) +
             "&text=" + encodeURIComponent(message);
 
